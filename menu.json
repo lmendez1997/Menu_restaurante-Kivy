@@ -1,0 +1,11 @@
+{
+  "productos": [
+    {"nombre": "Hamburguesa Clásica", "precio": 120, "categoria": "Comidas"},
+    {"nombre": "Pizza Personal", "precio": 150, "categoria": "Comidas"},
+    {"nombre": "Refresco", "precio": 35, "categoria": "Bebidas"},
+    {"nombre": "Jugo Natural", "precio": 45, "categoria": "Bebidas"},
+    {"nombre": "Pastel de Chocolate", "precio": 60, "categoria": "Postres"},
+    {"nombre": "Helado", "precio": 50, "categoria": "Postres"}
+  ]
+}
+
